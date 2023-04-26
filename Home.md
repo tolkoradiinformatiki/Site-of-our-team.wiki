@@ -1,6 +1,6 @@
 <HTML>
 <HEAD>
-<TITLE> Наша домашняя страница </TITLE>
+
 </HEAD>
 <BODY TEXT="000000"
 BGCOLOR="#ebd0b5"
